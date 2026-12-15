@@ -1,11 +1,11 @@
 # Gravador de Plaquinhas NFC
 
-Um appzinho que eu uso pra configurar aquelas plaquinhas de "avalie a gente no Google".
+Um app que eu uso pra configurar aquelas plaquinhas de "avalie a gente no Google".
 
 A ideia é simples: o cliente encosta o celular na plaquinha e já cai direto na tela de
 escrever a avaliação do lugar. Sem ficar procurando nada.
 
-👉 **Pra usar:** https://gravador-nfc.vercel.app
+👉 **Para usar:** https://gravador-nfc.vercel.app
 
 ---
 
@@ -38,7 +38,7 @@ de avaliação pronto". Se você tiver o link de avaliação de outro jeito, col
 
 ## Histórico
 
-Tudo que você grava fica salvo numa listinha no próprio celular: nome do lugar, link e data.
+Tudo que você grava fica salvo numa lista no próprio celular: nome do lugar, link e data.
 Dá pra pesquisar, gravar de novo em outra plaquinha, copiar o link ou apagar.
 
 Só lembra: fica salvo **só naquele celular**. Se limpar os dados do Chrome ou trocar de
